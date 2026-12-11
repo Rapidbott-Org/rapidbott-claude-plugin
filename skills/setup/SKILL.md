@@ -13,12 +13,12 @@ For deletion, explain what will be removed and any known impact. For publishing,
 
 ## Start the connection
 
-When the user asks to connect Rapidbott Flow, check whether the `rapidbott-flow` MCP tools are available. This plugin connects to `https://app.rapidbott.com/api/mcp/rapidbott-flow`.
+When the user asks to connect Rapidbott Flow, check whether the `rapidbott-flow` MCP tools are available.
 
 If the tools are not available yet, tell the user to connect the server and sign in to Rapidbott:
 
 - **Claude (web, desktop, Cowork):** open the plugin or connector settings for Rapidbott Flow and choose **Connect**, then complete the Rapidbott sign-in and consent page.
-- **Claude Code:** run `/mcp`, select `rapidbott-flow`, and start its sign-in.
+- **Claude Code:** open the MCP server manager, select `rapidbott-flow`, and start its sign-in.
 
 Never ask for the user's password, API token, or other secret. Sign-in happens only on Rapidbott's own consent page.
 

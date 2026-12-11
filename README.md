@@ -1,6 +1,6 @@
 # Rapidbott Flow for Claude
 
-Build and update chatbots in [Rapidbott Flow](https://rapidbott.com) from Claude. The plugin connects Claude to the Rapidbott-hosted MCP server and adds skills for connecting your account, building chatbot flows, and managing Rapidbott ecommerce stores.
+Build and update chatbots in Rapidbott Flow from Claude. The plugin connects Claude to the Rapidbott-hosted MCP server and adds skills for connecting your account, building chatbot flows, and managing Rapidbott ecommerce stores.
 
 ## What it can do
 
@@ -20,26 +20,17 @@ Build and update chatbots in [Rapidbott Flow](https://rapidbott.com) from Claude
 
 ## Getting started
 
-1. Install the Rapidbott Flow plugin in Claude.
+1. Add the Rapidbott Flow plugin in Claude.
 2. Connect the `rapidbott-flow` server and sign in to Rapidbott when prompted. Choose the chatbot(s) and permissions to allow.
 3. Ask Claude: *"List the flows in my Rapidbott chatbot."*
 
-### Claude Code
-
-```bash
-claude plugin marketplace add Rapidbott-Org/rapidbott-claude-plugin
-claude plugin install rapidbott-flow@rapidbott
-```
-
-Then run `/mcp`, select `rapidbott-flow`, and sign in.
-
 ## Requirements
 
-A Rapidbott Flow account at [app.rapidbott.com](https://app.rapidbott.com). Some features depend on your Rapidbott plan.
+A Rapidbott Flow account. Some features depend on your Rapidbott plan.
 
 ## Support
 
-This plugin is maintained by Rapidbott. For help, visit [rapidbott.com](https://rapidbott.com).
+This plugin is maintained by Rapidbott. For help, use the support link on this plugin's listing.
 
 ## License
 

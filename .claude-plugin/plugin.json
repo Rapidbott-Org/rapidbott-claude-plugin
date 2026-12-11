@@ -1,7 +1,7 @@
 {
   "name": "rapidbott-flow",
   "displayName": "Rapidbott Flow",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Build and update Rapidbott Flow chatbots and, when authorized, manage Rapidbott ecommerce catalogs and order fulfillment.",
   "author": {
     "name": "Rapidbott",
@@ -9,6 +9,9 @@
   },
   "homepage": "https://rapidbott.com",
   "privacyPolicyUrl": "https://app.rapidbott.com/privacy",
+  "termsOfServiceUrl": "https://app.rapidbott.com/terms",
+  "documentationUrl": "https://app.rapidbott.com/help-center/rapidbott-flow-ai-integrations",
+  "supportUrl": "https://app.rapidbott.com/help-center/rapidbott-flow-ai-integrations",
   "repository": "https://github.com/Rapidbott-Org/rapidbott-claude-plugin",
   "license": "MIT",
   "keywords": [

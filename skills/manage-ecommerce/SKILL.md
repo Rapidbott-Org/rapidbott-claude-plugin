@@ -5,6 +5,12 @@ description: Manage the user's Rapidbott stores, product catalog, variants, and 
 
 # Manage Rapidbott Ecommerce
 
+## Confirm before making changes
+
+Inspect and prepare the proposed change first. Show the user the exact account, resource, action, and expected effect, then wait for a separate affirmative reply before using any tool that creates, updates, deletes, connects, or publishes a resource. Connection permissions and the initial request allow planning. Approval applies only to the specific proposal the user saw. You may ask once for a clearly listed batch. If the target, scope, or effect changes, ask again.
+
+For deletion, explain what will be removed and any known impact. For publishing, review the saved draft first, show its exact revision and any unresolved warnings, then request separate approval for that revision. If the revision changes, review again and obtain fresh approval. Use only authorized tools; if publishing is unavailable, direct the user to review and publish in Rapidbott Flow.
+
 ## Check access and target
 
 Use `list_ecommerce_stores` to confirm the account and store. Ask which store only if the user's request does not identify one unambiguously. Use the store's reported currency for prices. If a tool is missing, explain which separate permission is needed; do not attempt direct APIs or other credentials.

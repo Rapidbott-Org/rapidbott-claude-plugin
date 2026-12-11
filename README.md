@@ -5,6 +5,7 @@ Build and update chatbots in [Rapidbott Flow](https://rapidbott.com) from Claude
 ## What it can do
 
 - **Build chatbots:** list, read, create and update chatbot flows as unpublished drafts, using your chatbot's templates, forms, webhooks, custom fields and supported node types.
+- **Review and troubleshoot:** review saved drafts before publishing, create reusable web forms, and diagnose why a chatbot or channel (WhatsApp, Telegram, Instagram, Web Chat, Voice) isn't working, with step-by-step fixes.
 - **Publish (optional):** publish a flow only when you grant the separate publish permission and explicitly ask Claude to publish.
 - **Ecommerce (optional):** view stores and products, add or edit products, read orders, and update order fulfillment when you grant those permissions.
 

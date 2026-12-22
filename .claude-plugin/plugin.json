@@ -1,7 +1,7 @@
 {
   "name": "rapidbott-flow",
   "displayName": "Rapidbott Flow",
-  "version": "1.2.1",
+  "version": "1.2.4",
   "description": "Build and update Rapidbott Flow chatbots and, when authorized, manage Rapidbott ecommerce catalogs and order fulfillment.",
   "author": {
     "name": "Rapidbott",

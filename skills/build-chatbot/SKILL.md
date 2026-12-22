@@ -47,3 +47,22 @@ Use `list_flow_node_types` and `get_flow_authoring_guide` at the start of each b
 After saving or when asked to review, call `review_flow_draft` for the saved flow ID if the tool is available. Read the same revision with `get_flow` to check that it meets the user's requirements. If the tool is unavailable, review the saved graph and any warnings returned by the draft tools.
 
 Report the revision, concrete issues with their node or branch, and suggested improvements. Include a short simulator checklist tailored to the flow, covering successful paths, invalid inputs, empty results, integration failures and handoff where applicable. Distinguish static review from simulator execution. A simulator run can write real records or call live services, so use mock or test connections for runtime checks. Show the review to the user before publication.
+
+
+## Shopify shopping templates
+
+For a complete Shopify shopping, checkout, confirmation and abandoned-checkout journey, call `get_shopify_template_options` for the selected chatbot. Prefer `shopify-native-shopping`; use `shopify-legacy-checkout` when the user requests the legacy approach. The user must connect Shopify in Integrations first. Check the returned readiness and explain any webhook setup needed.
+
+Use `install_shopify_chatbot_template` only after the user approves the exact target and the three unpublished drafts. The target must have an empty, unpublished Main Flow. If it already contains work, preserve it and offer to create a separate chatbot with `create_project` when permitted. Use the authorized chatbot connection and pass only templateId. Review the returned flow IDs and drafts. Publish the follow-ups before Main Flow only after separate publication approval. Installation does not create orders or send messages.
+
+## Rapid Hub and Rapid Pass
+
+When separately authorized, use list_crm_pipelines and create_crm_pipeline to inspect or create a pipeline with stages. Use create_crm_record for a deal or ticket in a verified stage; existing CRM automations may run. Use list_hub_invoices and create_hub_invoice to create a draft invoice with the approved customer, currency and line items (unitPrice and quantity). Draft invoices are not emailed or issued.
+
+Use list_rapid_pass_events and create_rapid_pass_event for Rapid Pass events. Confirm the venue, timezone, dates, registration fields and ticket details first. Events created through this tool are unpublished and unlisted, with payments and email notifications disabled. Configure and publish them in Rapid Pass when ready.
+
+These permissions apply to the account. Preview each change and obtain the user's approval before creating records. If the tools are unavailable, explain the required permissions and ask the user to reconnect with the updated plugin.
+
+## Booking appointments
+
+Use the manage-bookings skill and booking tools to inspect real events and availability. Create native appointment events only after approval, and distinguish creating an event from booking a customer. Confirm any real booking and possible notifications separately.
